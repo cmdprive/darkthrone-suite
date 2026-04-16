@@ -1,0 +1,20 @@
+# This repo hosts DarkThrone Suite RELEASE binaries only.
+# All builds are attached to GitHub Releases, not committed to the tree.
+
+# Build artifacts
+*.exe
+*.msi
+*.pdb
+*.pyc
+*.pyo
+__pycache__/
+
+# OS cruft
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
